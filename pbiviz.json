@@ -1,0 +1,25 @@
+{
+    "visual": {
+        "name": "bulletTargetChart",
+        "displayName": "Bullet Target Chart by Abenathi",
+        "guid": "BulletTargetChartDCCF2BB76F894BEDA30B34456E73B253",
+        "visualClassName": "Visual",
+        "version": "1.0.0.0",
+        "description": "Bullet chart for targets: actual bar against a target marker on qualitative range bands, with an optional comparative marker, horizontal or vertical layout, sorting, data labels, conditional bar colours and scrolling.",
+        "supportUrl": "https://github.com/nation633/bullet-target-chart/issues",
+        "gitHubUrl": "https://github.com/nation633/bullet-target-chart"
+    },
+    "apiVersion": "5.11.0",
+    "author": {
+        "name": "Abenathi",
+        "email": "56834716+nation633@users.noreply.github.com"
+    },
+    "assets": {
+        "icon": "assets/icon.png"
+    },
+    "externalJS": [],
+    "style": "style/visual.less",
+    "capabilities": "capabilities.json",
+    "dependencies": null,
+    "stringResources": []
+}
